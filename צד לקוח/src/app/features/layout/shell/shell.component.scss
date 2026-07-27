@@ -1,0 +1,115 @@
+.app-shell {
+  height: 100vh;
+  background: transparent;
+}
+
+.side {
+  width: 260px;
+  color: #dbeafe;
+  background:
+    linear-gradient(180deg, rgba(8, 21, 40, 0.98), rgba(7, 17, 31, 0.98));
+  border-right: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin: 16px 14px 22px;
+  padding: 13px 14px;
+  color: #ffffff;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  background: linear-gradient(
+    135deg,
+    rgba(37, 99, 235, 0.28),
+    rgba(139, 92, 246, 0.2)
+  );
+  border: 1px solid rgba(96, 165, 250, 0.28);
+  border-radius: 14px;
+
+  mat-icon {
+    color: #38bdf8;
+  }
+}
+
+.topbar {
+  min-height: 72px;
+  color: #e8f0ff !important;
+  background: rgba(7, 17, 31, 0.76) !important;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.14);
+  backdrop-filter: blur(18px);
+}
+
+.topbar .title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.spacer {
+  flex: 1;
+}
+
+.content {
+  min-height: calc(100vh - 72px);
+  padding: 28px;
+}
+
+:host ::ng-deep .side .mat-drawer-inner-container {
+  scrollbar-width: thin;
+  scrollbar-color: #2563eb transparent;
+}
+
+:host ::ng-deep .side a[mat-list-item] {
+  margin: 4px 12px;
+  border-radius: 10px;
+  color: #a8bbd8;
+  transition: all 0.2s ease;
+}
+
+:host ::ng-deep .side a[mat-list-item]:hover {
+  color: #ffffff;
+  background: rgba(56, 189, 248, 0.1);
+  transform: translateX(-2px);
+}
+
+:host ::ng-deep .side a.active {
+  color: #ffffff;
+  background: linear-gradient(
+    90deg,
+    rgba(37, 99, 235, 0.4),
+    rgba(56, 189, 248, 0.12)
+  );
+  border: 1px solid rgba(56, 189, 248, 0.22);
+}
+
+:host ::ng-deep .side .mat-icon {
+  color: #67e8f9;
+}
+
+:host ::ng-deep .side .badge {
+  margin-inline-start: auto;
+  padding: 2px 7px;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  background: #e11d48;
+  border-radius: 99px;
+}
+
+@media (max-width: 760px) {
+  .content {
+    padding: 16px;
+  }
+
+  .side {
+    width: 230px;
+  }
+
+  .topbar button[mat-button] {
+    display: none;
+  }
+}
